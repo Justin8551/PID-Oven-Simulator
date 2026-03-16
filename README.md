@@ -1,4 +1,4 @@
-#Oven PID Control Simulator
+# Oven PID Control Simulator
 
 A Python simulator of a thermal process controlled by a discrete-time PID algorithm. The simulator models the thermal dynamics of an oven and allows users to experiment with different PID parameters to see how they affect the system's response.
 
@@ -17,3 +17,5 @@ Usage:
  4. Observe the temperature response of the oven over time and adjust the PID parameters as needed to achieve the desired performance.
 
  The simulator allows users to experiment with different scenarios(like the ones in the code) to see how the system responds to disturbances and changes in setpoint temperature. PID controls the example oven's temperature and makes them reach the setpoint temperature after a disturbance.
+
+ Author: Dumitru Gabriel Justin
