@@ -27,8 +27,12 @@ def run_exp():
     for i in range(steps):
         t = i * dt
         disturbance = 0
+        if t == 2:
+            disturbance = -11.0
+        if 100 <= t <=169:
+            disturbance = -20.0 #another power loss from open the oven
         if 150 <= t <=170:
-            disturbance = -12.0 #power_loss from open the oven
+            disturbance = -15.0 #power loss from open the oven
 
         current_temp = oven.current_temp
         power = PID.calculate(setpoint,current_temp) #PID decide the temperature
